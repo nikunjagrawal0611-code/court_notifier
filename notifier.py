@@ -21,7 +21,6 @@ def send_telegram(msg):
     except Exception as e:
         print("Telegram error:", e)
 
-
 def safe_click(xpath, retries=3):
     """Robust click handler to avoid stale element"""
     for attempt in range(retries):
